@@ -1,5 +1,7 @@
-
+import java.util.ArrayList;
 public class Equipo implements Identificador{
+	
+	private ArrayList<Pelotero> peloteros=new ArrayList<Pelotero>();
     private String id;
 	private String nombre;
 	private String provincia;

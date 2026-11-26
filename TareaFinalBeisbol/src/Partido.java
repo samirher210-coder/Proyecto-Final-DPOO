@@ -4,9 +4,9 @@ import java.util.HashMap;
 public class Partido implements Identificador {
 	
 	private String id;
-	private HashMap <Integer,Equipo> equipos;
+	private HashMap <Integer,Equipo> equipos= new HashMap<Integer,Equipo>();
 	private Date fecha;
-	private HashMap <Integer,Equipo> carreras;
+	private HashMap <Integer,Integer> carreras= new HashMap<Integer,Integer>();
 	private int cantAudiencia;
 	private boolean terminado;
 	
